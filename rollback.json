@@ -1,42 +1,26 @@
 {
-  "generated": "2026-11-29 16:05",
-  "note": "能退回的历史版本。每个条目独立签名，改任何一项都会被客户端拒绝。清单里的每个版本都实测过：退回去之后能自己检查到新版本、下载、安装、重启，也就是说退得回去也升得回来。",
+  "generated": "2026-11-29",
+  "note": "能退回的历史版本。每个条目独立签名（版本|sha256|字节数），改任何一项都会被拒绝。清单里的每个版本都实测过：退回去之后能自己检查到新版本、下载、安装、重启，也就是退得回去、也升得回来。",
   "versions": [
     {
-      "version": "1.37",
-      "notes": "老架构：PPT 由网站生成、电脑下载。网站现在还在，所以这一版能正常用",
+      "version": "1.42",
+      "notes": "v1.42：把「怎么关」这件事说明白了。以前点右上角 × 只是收进右下角托盘（这是故意的，好让它在后台继续帮你出片），真要退出得右键托盘里一个小图标——可那个入口藏得太深，很多人根",
       "windows": {
         "urls": [
-          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe",
-          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe",
-          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe"
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe"
         ],
-        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe",
-        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe",
-        "sha256": "a1c20683e3426c950c28041eefb3364e59ae055f7a5dbb68ad4c98cebf5e2837",
-        "size": 34638989
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
+        "sha256": "e8805d50c7ebf4dccb26821283451f6c735d5294ecc2327c4a6f8212273c2145",
+        "size": 25727722
       },
-      "sig": "aocdFmuwyxR+ibcCm1sZI79+KpaBfSrLhRW4/Yqh742O2tMm6A1olSn+ngvLQln5K+Lj4FX5AyiF5PodqMNnQZEfo8r0rrDy5RFmPguhTLADFwqqkRu0ORo0Ozu+39n1mfn4QGzxpYgDQ/M61I4gWLEKpYP0DOjPyhgF8w+zp42GwgUJDWotPXed5Ajo4ya2QePGlKrr2ZgwrnzDeW53gBWaOnY9Ue7LGxVaxcGoBerdNU1EFfRyl21Ijmf1uk2saEKba+3E+oE2fkOmZVZEvP0+qjeXsoMakfOlUKLlMvcOXj5Ve/Bem/cr687/SDtpDrFek38y2t0q143eHYAGZA=="
-    },
-    {
-      "version": "1.40",
-      "notes": "原生窗口第一版：不再借浏览器，双击一两秒出窗口，带托盘",
-      "windows": {
-        "urls": [
-          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe",
-          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe",
-          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe"
-        ],
-        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe",
-        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe",
-        "sha256": "97de080885689043acbd1634b96a4ef1e6a34493059f4bf7ef1d51f6aae85b9c",
-        "size": 25724689
-      },
-      "sig": "PPS7OkSaCCQmvgd710tc4nCEaI/vaI20SKkaaLYz5q0A7ZEYCCRnS/eJasnktsf0DtIeLhGXIF351dif7p1SnvcY1z80uxjp1Vb+ck3EeF7rvj4rjIFzhI/cgsHyJooldimvhrEnpBZGiDB0GKDPZ5UHW/ZAH37HNY6slQsw0R8xOFQoFSYil6GUgvFgRjdT6RpFzLl1Or/+H/aL0ZFsKv1XP5CdxFWuMQ3MZdPYyIwx2/z3a2MSrH96NjGzTdF+fLtP/kqqNhnj0eQncp+cZq3cireSrDvCJxLDMF4VOGSd4HGxHI9sMyAahG6GrONVGf+nzfIOqHjmu21UjU7FYw=="
+      "sig": "yKabTQoMF1bmy53YE5SsGZnUmKAwHinZ0xHHBf8yZBY2NL8wWt6i1g76D2ss65cO6THg7N4ERhfljyP8oLVUVE1n5nqfBDDbhSLhpU+fIlWNjsZ2HkYhCDntjw5lSweGlGe+Zn5nTXhKwrqkgAMBnIC/lr0J091fTDvpxwHc2kbY/6P3JCCFBlMqWaxhdPRqZwRjARgXJvpSa2H+GjlatH0Rv8UbJVEPh6Fc3vOr0MCLLH+H1UAGiOzhNijZiTbcUbzm55XJLvZK1dmhQ1iqMu3xqeKbXOsMxqbxoIa2GEFomT3ptt8SHvXvSkEO2GXW+hOIRq6De/AADj2pw8oW0Q=="
     },
     {
       "version": "1.41",
-      "notes": "加了「青少年适宜与有趣」评分项（80 分），选题更适合在班里放",
+      "notes": "v1.41：多了一个「青少年适宜与有趣」的评分项，80 分，是六项里最重的一项。它管两件事：一是不让太血腥猎奇的新闻混进来；二是优先挑同学真愿意看的内容——航天、科创、体育、动物这",
       "windows": {
         "urls": [
           "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.41/NewsPPTDownloader.exe",
@@ -51,20 +35,404 @@
       "sig": "M14C8OlN6Nn3J5Hk8RriUXw3BDk4s7JNagxh/UWxtMlyeQ8NmCQ00yQpbKA9ClSmfIBcj+Z/QYzzYqpuVbk7ASpHrD7UOEVKBiR4illwZ1Oa0HEDc4lMkfsU6FNLLEWYHm+uvedtWTfBgiZI1RJ+iiU1psabNSvPIMxndSwFo67x4RqEckb/nq1rVZtTtnm+pM8mWyViZ9iVM7OA56+XE+ZkeTNrdr8tETQMngywl/JUi3KHjCBPiWiO72dyWcA9AHDuxLDI/OolfQHZdpScjUi8k4K+LZm8xM8OuN+FI2sb53jjBpugOFpjldVQJbmvCcrA4mJ134ivBSLKHnKm4A=="
     },
     {
-      "version": "1.42",
-      "notes": "当前版本：窗口底部两个大按钮，能彻底退出；修了确认框不弹的问题",
+      "version": "1.40",
+      "notes": "v1.40：界面换成真正的 Windows 窗口，不再借浏览器当画框。以前点一次可能开出好几个窗口、窗口一出来被别的文件压在下面、关掉之后还会留一串浏览器进程——这些毛病都是「借来",
       "windows": {
         "urls": [
-          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
-          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
-          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe"
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe"
         ],
-        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
-        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
-        "sha256": "e8805d50c7ebf4dccb26821283451f6c735d5294ecc2327c4a6f8212273c2145",
-        "size": 25727722
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe",
+        "sha256": "97de080885689043acbd1634b96a4ef1e6a34493059f4bf7ef1d51f6aae85b9c",
+        "size": 25724689
       },
-      "sig": "yKabTQoMF1bmy53YE5SsGZnUmKAwHinZ0xHHBf8yZBY2NL8wWt6i1g76D2ss65cO6THg7N4ERhfljyP8oLVUVE1n5nqfBDDbhSLhpU+fIlWNjsZ2HkYhCDntjw5lSweGlGe+Zn5nTXhKwrqkgAMBnIC/lr0J091fTDvpxwHc2kbY/6P3JCCFBlMqWaxhdPRqZwRjARgXJvpSa2H+GjlatH0Rv8UbJVEPh6Fc3vOr0MCLLH+H1UAGiOzhNijZiTbcUbzm55XJLvZK1dmhQ1iqMu3xqeKbXOsMxqbxoIa2GEFomT3ptt8SHvXvSkEO2GXW+hOIRq6De/AADj2pw8oW0Q=="
+      "sig": "PPS7OkSaCCQmvgd710tc4nCEaI/vaI20SKkaaLYz5q0A7ZEYCCRnS/eJasnktsf0DtIeLhGXIF351dif7p1SnvcY1z80uxjp1Vb+ck3EeF7rvj4rjIFzhI/cgsHyJooldimvhrEnpBZGiDB0GKDPZ5UHW/ZAH37HNY6slQsw0R8xOFQoFSYil6GUgvFgRjdT6RpFzLl1Or/+H/aL0ZFsKv1XP5CdxFWuMQ3MZdPYyIwx2/z3a2MSrH96NjGzTdF+fLtP/kqqNhnj0eQncp+cZq3cireSrDvCJxLDMF4VOGSd4HGxHI9sMyAahG6GrONVGf+nzfIOqHjmu21UjU7FYw=="
+    },
+    {
+      "version": "1.37",
+      "notes": "v1.37：换了个更结实的做法——PPT 改成在你自己的电脑上做，不再等网站。以前是「网站负责做，电脑负责下」，而网站是免费托管的空间，没人访问就会休眠，一睡就不出片了（11 月 ",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe",
+        "sha256": "a1c20683e3426c950c28041eefb3364e59ae055f7a5dbb68ad4c98cebf5e2837",
+        "size": 34638989
+      },
+      "sig": "aocdFmuwyxR+ibcCm1sZI79+KpaBfSrLhRW4/Yqh742O2tMm6A1olSn+ngvLQln5K+Lj4FX5AyiF5PodqMNnQZEfo8r0rrDy5RFmPguhTLADFwqqkRu0ORo0Ozu+39n1mfn4QGzxpYgDQ/M61I4gWLEKpYP0DOjPyhgF8w+zp42GwgUJDWotPXed5Ajo4ya2QePGlKrr2ZgwrnzDeW53gBWaOnY9Ue7LGxVaxcGoBerdNU1EFfRyl21Ijmf1uk2saEKba+3E+oE2fkOmZVZEvP0+qjeXsoMakfOlUKLlMvcOXj5Ve/Bem/cr687/SDtpDrFek38y2t0q143eHYAGZA=="
+    },
+    {
+      "version": "1.36",
+      "notes": "v1.36：修「刚下好的 PPT 被新版顶掉」。以前为了不让文件夹越堆越满，规矩是「只留最新一期」——每半小时换新的一期时，旧的那份会被直接删掉。出发点是好的，但用起来很坑：你正看",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.36/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.36/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.36/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.36/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.36/NewsPPTDownloader.exe",
+        "sha256": "1b40350992fa7ed460437f16fabe6f34e61905a2c8eb33859735125d23fd1f28",
+        "size": 11552530
+      },
+      "sig": "THAITsv1MsQ+aVkvWORKs56tC4NbzmCRCHYlfzBYRfYTntzZs+gSIUe02dhJy6+Cte99JFR36T7lVtiKhbOlLv1G+ze8cVGdTyrhtUXmYtpS2G0MyichYXpVuoVHo4JV8+qonfJzzuWMcqOCiLcgqMy0uh6kBwKiz81IOmaOu7jA6DqGFxpW2lzO3ggHh6Oc5fZAxmct1WMURuSmgo4yVsj6TGH8NE0F5bnLZY/wPqcGbVkNGSI3iMWXz405wAU8+z2eeiF2adWZYCykVqfvq1z7lFMGF93/E2KnOsi4mjDhdIqC7jmq0IVwt48lVIdasWfyoAOnEpgU1Cg/d4CkbA=="
+    },
+    {
+      "version": "1.35",
+      "notes": "v1.35：下载时的临时文件不再堆在你眼前了。为了下得快，程序是把一期 PPT 切成 6 段同时拉的；以前这 6 段和拼装用的半成品就摆在最终文件旁边——程序放在桌面上，桌面就会同",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.35/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.35/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.35/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.35/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.35/NewsPPTDownloader.exe",
+        "sha256": "a393c87e0f4b5d43d3ad0aee3b4536d35fa69a8e2e041b38ebb484f0131bc5d8",
+        "size": 11551138
+      },
+      "sig": "mPMtBDAVtAGNqurJdJ75qC1OX3bRqMDrV8AiMVu9C1QsJsFK6KDiQgmulcNIlCe32EOvt2kjdFxNTwytIzdAj42c3Ud47Iu7XKNHo8wRx0cm+ndD+W14nVj9IF4GAlBGaaFIljAX2QTTW820y8UbXIEYe1/ASPSZkzbbAeC3L+r2L0xn/44HzR/48ukoiUl4wypyvSSYgXIKYO5+uxE0vwZkwuttLiE/5Yqk/c4d3tvPQUtmqrDL21Y3TNdJfSF2LWOadmhpj7n+qQzBPRYNafBr0Icg59KnTre0YG45sRxRWUYAPd9lwKdkdDU95LomI9x2S1loUrsjj61ppH32pQ=="
+    },
+    {
+      "version": "1.34",
+      "notes": "v1.34：修「桌面上冒出一堆删不掉的 PPT 图标」。以前每半小时换新一期时，旧的 PPT 是「扔进回收站」处理的：一是不及时，二是窗口里的图标要等系统自己刷新才消失，桌面上就留",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.34/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.34/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.34/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.34/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.34/NewsPPTDownloader.exe",
+        "sha256": "628cb2517b6609c34a6d2d000527028b4abb26ec51687ba70277cf0fee4f8888",
+        "size": 11550406
+      },
+      "sig": "Evshxone7inLmlWxqLh/3YmPSDjrwTE0sQJKq1a1kQ1rFcAPyYiKNkqD9ON/vscioPuksZ7JrMpeTBcd9LJQ89VfB7/SCfRoLkXP63D7Cqku8j8PFZW00po9iIRl9zr9J6cE9N0HGf6wrlchHuJBe66fFpNmDGiNKiHcs3ARIMxGhImAauh/CIMVSRjkHUjOZU1KmqSp3eMCq9HDRC1xZEBwbGT81CqW9peE9k0zYcN/0p5EOArqdoJYQRw+Eizw61qP85OM8+Vss8cYGnc6XKxh6wx+gkUmt1mUDHd8ghd4cb5lYdm1QR8yhBt14au9LkEabRLEk0jfz6y0bhQSxQ=="
+    },
+    {
+      "version": "1.33",
+      "notes": "v1.33：修「桌面上多出一个删不掉的文件夹」和「后台有个脚本一直不结束」。这两个是一个原因：更新时程序会启动一个后台小脚本来替换文件，而这个脚本默认「站在」程序所在的文件夹里。W",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.33/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.33/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.33/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.33/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.33/NewsPPTDownloader.exe",
+        "sha256": "0e264a064a57eacd85be15b7b815256f164c582a0069b7d9617abc59f15a38b9",
+        "size": 11549028
+      },
+      "sig": "TFUcoktdhly4awpMgqK89sRxLaYdRcsrAI1BlrIjSqlGcmvVAihHee48jXJNIkhU29IxBp6hrMkSh1+40cT3/1STBet1jxiXOr+PNYu6gQNVVq69J2loXXxsL7OA1y9M5d+YdnjBqB6QrPzGFyBmn+L9ghvD99PydLqMcnZWtzv6h1BiaiQebM/KgnsFblkV/RbMVSgpmpWAjgA2xkZzGy1reSQQkdVStmGGqG8PTJPBS8g4rCSKiKg7G/VWBIo3Femjc+8W/63YYrdNJaOM/SbMqx9tWs14a20OJzJm76xsXORg0VfDSh3Y/DfmWeuD/y3GWX8d0tJUXWIVgWlXQg=="
+    },
+    {
+      "version": "1.32",
+      "notes": "v1.32：接着上一版把「更新装不上」的剩下一半补完。一，如果你的程序文件本身已经被清理工具或杀毒软件删掉了（进程还在跑、文件却没了），以前会一直报「更新失败」让人摸不着头脑，现在",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.32/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.32/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.32/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.32/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.32/NewsPPTDownloader.exe",
+        "sha256": "b2fd7c8d0723d857f8b44a415b3e88b58e628e954044cc68cb5d635cfda028da",
+        "size": 11547898
+      },
+      "sig": "WgM+pryKRyrWYe+PZ7I0aWctaLCwSscACZEZdd167xnX7d9vDlZqRx04eA5bixR3TYzEPGkawopZQ4MI2U6Gdu7TfD7ZRk54wwFjwn+EfljqPiqTfd8FEw3LQrq7yd760lSGax2VPQYbpQdUUOTPpYi1Lf4Mm5hLowTWIl6Ol0/6BaFI0kcF2EjELZ3XNNf7mmI7BwK0k4XDQEzAZjjAWGep9zvMV8eqVP7USHXwtUqgRfFLyMuFD4/toKkRxvZ3Jo8KqXTLIPmExgD70cAh7FVg4aNLvxTYbK5CONyBKN/JB+Qo+dnnrVa/4uXLy8qjRyrnm3sghV4NijhSbB1D2A=="
+    },
+    {
+      "version": "1.31",
+      "notes": "v1.31：修「更新装不上、装完版本号还是旧的」这个毛病。原因是换文件之前没把旧程序关干净——Windows 不允许覆盖一个正在运行的程序，哪怕只是后台还留着一个没窗口的残留进程，",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.31/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.31/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.31/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.31/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.31/NewsPPTDownloader.exe",
+        "sha256": "1e0eb5bb4ad13aa8b7b9ab82e382736ca35c7f93bea833bf69a03d353be6d27b",
+        "size": 11547229
+      },
+      "sig": "gy3tadmr408ki0Mxp+qUrl56bKwqNM8NuihaPECyyFXkC8lK6qKdIQwb5HmC4a4dio7R+yog0WbIlbs369raDKbcNEjlNEwAAYLjLI57Qit87xqqm6odlTJUVN3xOYQXJXospgGY0IwJfna4ku2GiKTfrogOaLfISNjKClQMOs9JMe0Dh0H9808i+I9UKBZ1CwEhUvmETShrkkWW8nmyVeXkgG1moVQpL1sm1DQ+QiKeuMViJ3Nt3hJBTj3MyRXSD23nam2rdkF2lM7Eto9TpOf378t2BXxjMruUb2QxToAQUABceR3g01m1PHPGiG2tf5q8TNelgu9Hk29SdipLMA=="
+    },
+    {
+      "version": "1.30",
+      "notes": "v1.30：修两个真的会让程序用不下去的毛病。一是下载 PPT 会直接失败，界面上只留一句谁也看不懂的英文（cannot access local variable 'got'）—",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.30/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.30/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.30/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.30/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.30/NewsPPTDownloader.exe",
+        "sha256": "91f08389231702bb757fdbeed82c7baeb2a433fb880f3352356c1d0c0fdcfdbc",
+        "size": 11546983
+      },
+      "sig": "VOYfFOkR0H6EqQKFLlES09DGkOkurftOlr1I5N7DvpN4psjr2WUddDP56wpgyacFnZH/9lekrRGDEfbgF3rHeBQN/0jA+KutXleV/Y2jD7p03HgcN+FuhHVStn52sIXWkwC2ifKmpa0P9Sg8n6/+J+MQosvuyiCjH+qja/fMa/5V8PeyNBMZesPedQEUGWmOqfQZH1mjCFMrFiks/MMw72m0FMrxbLCHiZTxAwyVTuIcPjto6/DjpLDWK0fKmANj9J35wyR4plqdZlXi4PWG4BXrcdsEBU9g4O4Nzdy+MD0VCzlyvQ+LOE8nkIjt5dTVbue1RjBQ2omtNE4kUXqumQ=="
+    },
+    {
+      "version": "1.29",
+      "notes": "v1.29：报错全部改成中文了。以前网络一出问题，界面上会跳出一大段英文（像 Max retries exceeded、Read timed out 这种），同学看不懂，只能来问。",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.29/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.29/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.29/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.29/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.29/NewsPPTDownloader.exe",
+        "sha256": "2997981af7d19b5a3c697ed273cb0135d48718a9fc3285fe4c056e32ae6a6fa1",
+        "size": 11545953
+      },
+      "sig": "Fzg52+bz5Dok8gIbIwLCpEvHOJRaLjY9lNraFRt2hhoM8Mz2+a45oMI9fLousGesoV3RCGPGSUlYvwe0DT7YU1mSa43S0g7umJAEr9cHtR9xtvIQJLRFcjGSNL2SKvWMuBvcDGWxIb+jv3kdNwAikkbmvEanrIW8LpMayl4IC1Hznrd4Pxx8WPMDWJPVmGl2xjiMuTimXP6MNkavXufWXs0GmC2+tPd7Pps2rzPUtM8wAZx5rsEuZUc3uQHUfuCjNiLWIUzpHVHUoLK965P5tOAPjdXL2bUqhJayE97QE8j4/tWlwIzRFz6tbuI3xzThu1iU0eNpeM5pyMIXYO4PNA=="
+    },
+    {
+      "version": "1.28",
+      "notes": "v1.28：修一个会让程序彻底上不了网的毛病。程序打包成单个 exe 后，https 用的证书放在 Windows 的临时文件夹里，而 360 这类清理软件清临时文件时会把整个目录",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.28/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.28/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.28/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.28/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.28/NewsPPTDownloader.exe",
+        "sha256": "c90749e061cee7090ba57ca47ebfc98329a070ee680851cc44fcaa94982ad56e",
+        "size": 11540956
+      },
+      "sig": "q13Jsizx7VVaXWUgmc5fgTY38EaQgBMTpfQdRuIvKBBjZXU0al6biPEMq85lsn6GO7VFAjf1ZCjvsetBj/pTJU/QF3a9QrpxLRILZ+qLGAGNQyc7+TLBfPna/QSRn6/x01oEOQypATVGNFGm4kBDKTMpfW+vM+mASc1s6xACfzpfz/nHaIOgv6wuMSVWzxK+qTtdwKE9uK1bLyr7mMLwp3o1Z9iHDr3Z2me/4bYfgAOQZjk2Ho8VrPSWdVjdKWxasLONngCcW3msRnXmyFsWKripNpV6ikpF9MzgNi/ng+JxHp0fadSfbBrASMnjoh8FthksOcWmnmauxwhfcTBeUg=="
+    },
+    {
+      "version": "1.27",
+      "notes": "v1.27：修的是「第一次用」这一段。以前有两处会把正常情况当成出问题：一，文件夹里还没有 PPT 时（刚装好当然没有），重启程序界面就写「待配置」，看着像从没下过、像有毛病——现",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.27/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.27/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.27/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.27/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.27/NewsPPTDownloader.exe",
+        "sha256": "109850c8a0e5d1496751b4b90af26a1cda747d1a2e9f29985117745906b7ea25",
+        "size": 11537112
+      },
+      "sig": "pu/MYdhFSasQVnuyMyddQrkxcfOT1g9oiR06phN/bZUJVwdkcUt6dhxowIbLUXJS0E06dX6RBo8ErDRh3Shkuvj9anfxFUL2GGxby3Chf9uSU+Sux5i/fcIIOboPYMZ+hOPnkaMX4xK+0UnGxKgxzA+XRSfibCkNp5jauXQGRuFhttmXCYnn9PMOcZLuO2Eejul6z+m5IzyuIjwpe2upV0I/HXL9yxAtADOwHRve1MuVMwVV/vquD7KG/WZBwe8trryT+OWTItGQGn/lVmnEcBWqfpExVvjmt+9kla5pbRlP2OQvxVOL6YPkXANYItqVW882zYnIPh7vSWFVflFJIQ=="
+    },
+    {
+      "version": "1.26",
+      "notes": "v1.26：接着上一版收拾更新这块。「启动时自动检查新版本」那个开关原来混在「立即同步」的卡片里，跟更新的事分在两处，现在挪到最下面，紧挨着「检查更新」按钮。这样一来：要不要自动检",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.26/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.26/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.26/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.26/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.26/NewsPPTDownloader.exe",
+        "sha256": "4368b9ed00aac9346adbb6e9b79c1228e59fc3478c8e6a255930c62390341b90",
+        "size": 11535892
+      },
+      "sig": "piVjjh/5SGHOSjYwKS924PfgT6ljYFwzCT0s0Ukfc/cvUgjlgOB7QUh1xO4GGs1J+QugLkDhcn2ASuUZ3EEHXX65l2kv/Msu5ydveAb4ORfPVis0IKULS+4i/c/t23VFfZ27icWBHf3GN9JWhK5Zd4Vg49PJ+9rt5YpxtrS5+HwxeALC/c2tf6hhShMBRLKHciBKWfPuuGdc56ha8XV0alWRwGgfMByVS3JBI1ElfUvIdOxfiQ/cvxW5g6i4UbxEJNDsPUJb/1AAgAs/MsW/P3O+O2NUmjkyAUTlFHTzl1GZ29WLrqZT5mjm7l+cufdw6G9pFHmlzPpfodVHqPcigQ=="
+    },
+    {
+      "version": "1.25",
+      "notes": "v1.25：更新这块挪了个位置。以前点「检查更新」，结果跑到页面最顶上去，下载进度条藏在最下面，两个地方都不在眼前。现在全部收进底部「检查更新」按钮正上方的一条里：有没有新版、下载",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.25/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.25/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.25/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.25/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.25/NewsPPTDownloader.exe",
+        "sha256": "66b01483fcac57ee4f6e6d1fff613214adfb4047c8b6b888c252acb519ea8466",
+        "size": 11534736
+      },
+      "sig": "uwkCtoXcqGUG0xVNrH3R8MHaQA2D1BqclirOCzv2hxhU4tksCbjSHl3JNSGFzL+XbXuiQyJIS6Zsy7MoZUNmWM5XTNGFTonEb7YpfRFDvQ7VDVauhyJ5BhUL614swY4Fz+XELv6F7VEgg+0zA5VjyBnWUncLAiG5M7ucMC9+NjBMBA3Sr/IBvHYWXXuaThlXb5FhQwK/BKctoW+mxelniOrVTpqjYBYrX9eEW2Vb4K6W82l16DJBJpwzH6OHO7+oYkTiCay3LFu3C0AqJK0Js5K4m91f7nlQ5EmVo3u0HX7reuaaxgJClw1yfSDCiMHdKIoT+WZCpDmURH9b+xXhFQ=="
+    },
+    {
+      "version": "1.24",
+      "notes": "v1.24：改了一句说明。之前写的是「他一行一行写出来的」，不实——代码是在 AI 编程助手的协助下完成的。现在如实写清楚：代码由 AI 助手协助编写，但要做成什么样、功能留不留、",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.24/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.24/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.24/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.24/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.24/NewsPPTDownloader.exe",
+        "sha256": "39d9629f90b4e2af16b42c7aecebc0b910066e50fa7f83088922d7e1321949e8",
+        "size": 11531667
+      },
+      "sig": "mhD6MDbPg7CH9yYcN5dTNTsJmVBMbtKoXmaJDc5u+xcIQf4k+UIkliL7z37dFRzkYWvYdIYfRfLD1hlIpeXg6YetVmOAKb5/z44Dn2NgWIMfK0mvZ4I5MgdyeEpq1ZmbWvbXodLdauqJ9KeZeFBxLcciYtHdZZx6dJWpZvPV4+9RyW2LbzBjocFsVGFvcMNBwDd54GLBdOdBcKp7JqNOPGeyb9zyob61o3sJdOJ/1sfo4mZN5EhpeXdU5PGZpAgXBlP/jDCIFirP+secWiPKyyI7Py6a3Y/PjSNLg2ekuZjgjP6h65/0MPMHyLR9Lq/K1MjvWVW5Fe6eKaexGKW2HQ=="
+    },
+    {
+      "version": "1.23",
+      "notes": "v1.23：把 v1.22 试过的「私有仓库」方案撤掉了——那套做法要往程序里塞一把钥匙，被人扒出来照样能用，白费劲，所以退回公开更新，干净省事。这版真正加的是归属：程序里明写作者",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.23/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.23/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.23/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.23/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.23/NewsPPTDownloader.exe",
+        "sha256": "8a06cda2037aab1a583e274aa6883d860eb610ab71153367fcfde88fe7e19fa8",
+        "size": 11532093
+      },
+      "sig": "yTgwDlciovDnQwTdLMKDmhuGOlNZHk1vfAbV+v0/pwZ2INRhJBGVMuLwN+2bSiVSgtyXrNDTiZ7O0Vfr/CBDWET5+3dBNqpaMMMQJNMg9SukNVX4FgQkhz5tcn4hE10HQ4276J69RZli4FcGnxTZdT87lBf1g7P+dKiE0gjeM+IAQ1yQYFRhteqh1Bv5Fh3adRGkpc7psZL/TsIuU9ghoALVnmRoFVMCts67mas8o+lXfwTSUvmgdGKYJs5vroGkEEtSVa56Nbv2LzcyRX0j8aKb8tyU31nlSCPssBOEbmPiKYRGpwmurtbFt9FtRSpa9t6qrWzmzvKoYCNNoMsE5A=="
+    },
+    {
+      "version": "1.22",
+      "notes": "v1.22：为「把下载仓库转成私有」做准备——以后仓库设成私有，程序照样能检查更新、下载新版（走带钥匙的私有通道），别人从公网就搜不到、也拿不到安装包了。这一版界面上没有任何变化，",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.22/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.22/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.22/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.22/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.22/NewsPPTDownloader.exe",
+        "sha256": "cc605f48a9af670715a9e71755153dba8b177a65d6ddd1f47e6414eed37f2064",
+        "size": 11532604
+      },
+      "sig": "MZjvaId2Y9RGzzrgNBDpKjqzrZ05UQ3CIQRFlzCpmfi4gr1kRwa4AFxkp6UbQ3k+IAfW2pwAy0+4gGsbyBwSeJbAT0DIOWDLUS2LiAFiv8gHK4dWFcYGtA9YoJxtz5Ibju4YCZgXo7N7MF1BJ/EBMl5VKBN2VRTTuetFDaxEWlT+4xIy/MOnfXRhgKvQ3G26ejLUBVlhhbSjnfajT4ggMGE4E8sCMdgirNWWGbYOGAdta6DTIi1tNYIcdbIw7uEmpO80DYGDcunOaD4nZvy2u/1rLPivVkN7uAOguuWV/jLW8P/0pKM+qsJqx5s/5K5YgjKSlDGCRUPzKR31derqtg=="
+    },
+    {
+      "version": "1.21",
+      "notes": "v1.21：更新通道加了签名校验——以后就算某个下载镜像被人动了手脚，程序也能发现并拒绝安装，不会装上假的。另外几处加固：下载前先看磁盘够不够；下完再确认拿到的是真正的 Windo",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.21/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.21/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.21/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.21/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.21/NewsPPTDownloader.exe",
+        "sha256": "81a73f74e660cd007700d381a53464278259b770985c860210d97ab38843ca1a",
+        "size": 11527997
+      },
+      "sig": "dYgBGbUhebEJbkNNNlV8ZpoWLIHLMyi+ovAGB/W2xqsojiA70oVW5wAZ+E7WH0tvkkMODjvQCSuv4UjaxTv40Jvbjkwp7YQPQWYIPNJkD6mH6XZl9Rt58OdR1nM9wTVot/izc1QtiMNvl+i0wGahu7TxBF4PBDt8Kq4zHiDwXC4zsP+uiS2T6+o1/ASHvong8PR0fCjI3AUeLJPSXd2/eoA/0/wrJGf4ycWfmEuw01oesIhcxDsAtDoI2ISYrDHic14Bn2Tpuymz1py3LKegXspGHTPcE8Ws9u4q490WlbtckBlNcNlnkNYeuL01v7lP5Cl03RZjqDi6aPkVbGfpOg=="
+    },
+    {
+      "version": "1.20",
+      "notes": "v1.20：窗口左下角新增「关于」。点开能看到作者和获奖记录——2026 年 Robot Cup 青少年世界杯中国公开赛软件编程挑战初级组 C++ 一等奖、初级组总决赛 C++ 二",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.20/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.20/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.20/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.20/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.20/NewsPPTDownloader.exe",
+        "sha256": "ec037f8a073ff15e2ae03496a4cf2ceef59fa7e1757625ef6d7b31d36944bca6",
+        "size": 11520989
+      },
+      "sig": "GiS2RCQW2kwoUpL/hK9rhlTa2oIYBAJKRFEvD+I1MBOwCl1CfxAJ2VaNWCAd2oMvbp2QZDn9h16l0ILP+JvDz5CMrbEPPyD8erKS6KvRfA3XlL28TJ2s5LdIMurTy2pDTjH3OLe6ETYLVqzo+JsjP2fAV/4bco84SUFgbIpNuishS9MhBKn5JakDlLot+JQYlTtMaSLj8H4+oVHQHqrNcJadA9eUhaYbdgkyYK5W017uvtnf4+fX8jQhfzZihAELl4+Hru13b4fEVTUz5PcnU3pm6TnfVIauzGoyWSFqu7pBmQnsFE2XOpEgEMKRudUS2pbmIbaeexckCbLVdGN8Yg=="
+    },
+    {
+      "version": "1.19",
+      "notes": "v1.19：把上一版加的代码签名去掉了。原因很简单——自己签的证书 Windows 不认，别人的电脑上不但不会显示发布者，属性里反而会标一句「签名无效」，想彻底不报警还得每台电脑手",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.19/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.19/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.19/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.19/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.19/NewsPPTDownloader.exe",
+        "sha256": "17b48ccff0513b5b9926d7d2bc50f05b946ff955e21c69b6a9bc1e27098368f2",
+        "size": 11516727
+      },
+      "sig": "OB1aH0dAEJcRsqSAnvrYXeXLdQHHUCphL/i/P35mSHId4IZhU/T6RKvSLayO7N16nTJvl8nVsTMt7QCFBeAZJ2O05K/6uwhcKoIYmO3wx/UKUkFA9AB0i5xVYQ2+FGAW9jWM0Z/9s3AEvlIHcrkfAgrRs9mxclLCi3KNwnq+hN9dVTpxzgoVOsk6RDcnMj+Dm9pI1BfpmaL+FBPh5TxPgaBqSfmYj9+x12Znt4uvOEHsWJkqVF+Vr/r0WRi0PSDwpCVeR7YEw2CKDtH35ic7spRNxt82siSiTo9BLaE6Kg7WO1x3nWm9Js0hrqSzR3D7M1ivGohf7YJuZrvpLBl66A=="
+    },
+    {
+      "version": "1.18",
+      "notes": "v1.18：给程序加上了代码签名（数字签名）。装好后在 exe 上右键→属性→数字签名，能看到签名者，能证明这个 exe 是从我这发出去的、没被人改过。签名证书是自签的，第一次用如",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.18/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.18/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.18/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.18/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.18/NewsPPTDownloader.exe",
+        "sha256": "97a7eee75f57cb12dbb728ddd6ef3aff7feb7a4c2f30b45904c121f6bee9c399",
+        "size": 11527728
+      },
+      "sig": "GKDSGEd14/S0fn7iFFP1rC4BHAob/a1eCpexJUyxglCSrhn8lUMNSi2dwj4XgQBdSm9b0jyFbKRRNrRTzcz7x+8ZccxvOlSCch0QcxiYlWaEiVn/nQraRQCmhGKKdMv3nfRgs/W0EYzQ2g0VOyG9Z3btkXzJfjop+QCOkNhOB7MVs6BJVxBA7oyd7f1wmnSR4cWF4RS7vtrsULjfpE9qgfXcQIXq43uiPSVxrj/WNPZIZfmO17MQ2vqPI4t6Ru4TmWABqT3/qHy/6H/fBXZzykbd1GunCZ3v4x2FcVLmixWEmy6vwnTU4TiNdw3mKTS2LKDkWBaYhe/WV2ZNkC7waA=="
+    },
+    {
+      "version": "1.17",
+      "notes": "v1.17：同步更稳当了。1）每次同步前先核对本地和网站是不是同一期：同名且字节数一致，就直接算「已是最新」，不再重复下载。2）旧的 PPT 如果你正拿 PowerPoint 开着",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.17/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.17/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.17/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.17/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.17/NewsPPTDownloader.exe",
+        "sha256": "b022bb1bc6146dfaae30cb31742dc2cfc43385c414d03c17067d8e59c750e95c",
+        "size": 11519668
+      },
+      "sig": "fXyEl7bV9wZmFCFS0UoCauBbjFDCc118H7dvtJfNzajBr2Utiqey3QHT1nBqdc64Wht8PT4REDts4Hz1hWhwpByc0Nuo337aQtQMslKOMQjL8qvUaWX4xLZwn9hF1q3rtpA0xmDW4RPJioHhytLQmuMG8cSD5LsydavcDRa/U+7HNShG9maja5SZYHYugAcp7WEWPlpREXiTCNARcZoM0foyLhrx1D1IGtYUNkWjesyZkUuVnYph+7kDBj2mDICwHCwn3rHLhI5IyY8i65NvTuSuImM5nU8BQXebOHhCTZ7+h13qwm8mbYXKoAyNZrwEP9yoC6S0JGxztguSHwYjdw=="
+    },
+    {
+      "version": "1.16",
+      "notes": "v1.16：修了一个要紧的隐患——程序认窗口原来只看标题，你打开软件所在的那个文件夹时，资源管理器的窗口标题也叫「新闻实时播报-P55工程」，会被误当成我们的窗口；更新时按这个错号",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.16/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.16/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.16/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.16/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.16/NewsPPTDownloader.exe",
+        "sha256": "e471d255a4f8f9627ed0b3ad7542ec2b5c6eec33b0f7b0ca4d93487d78cf4fcd",
+        "size": 11518082
+      },
+      "sig": "FldyqrYDqP15dZILBvAxjRvO9sOpq7rebhfePAvEikpGE13rral73T+4JTsHC76mzdZ28Cm34KoIUSGep9JmYJ4Ni7iZDSCQdugulejkKanTqiX8CF5kBNRXXp0FO8E+RxwMRwXa2+S+sLzH5amCdHWSiunKbnAmlPlWahwnzrxcJgRDw2U2ZIEks9lTwZU5cyJybGSW5RiUROCKbTFUfRuBv3S/1A6eIaygdGlPTgehytcy2Dz7IoFYCJza3KnlsFzwCBjKuAdN7rf8VHxTi4+gU17tPXz9EOFLr+omjAJUYIlcv8Ag7JQvDCAQEoeVhG85sEBqSQlufoL0nX1UwQ=="
+    },
+    {
+      "version": "1.15",
+      "notes": "v1.15：1）文件夹清爽了——配置、同步日志、端口号这些不再往程序文件夹里丢，统一收到系统应用数据目录；使用说明也从 txt 搬进界面（点底部「使用说明」）。现在文件夹里只剩 e",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.15/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.15/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.15/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.15/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.15/NewsPPTDownloader.exe",
+        "sha256": "5d94ce57c006745b901063b3a00719395f7ce02ccacfd3a0dfc14eb662aa0020",
+        "size": 11514032
+      },
+      "sig": "RPEJikt7RRdQrMEbq17apu3EMkwjOfeG8eSTV0JWQ/YJtdSF8p9kSs0Q5BHBX475DiHIaifxCrXoMKsbdiKealkeT9QcEWAs8E+eh8IaWnVR5SrrQdnscHtkPjkHAtmgRZgwUpbopyeLIRCknzs1w9l77qyPwIyMlKOqEak27piAdgQYV34H0dIlWCWj551vGdBqbLR8COSxcaPJ9bAtJuuYssj1iBf+F5Ofg1Ez4uJkMC4oNtN/rrFJMn7fjpdz7AgOHImuL7Tc200F90NO/rE0DkhXwN8b/ti3C9AB0EhoHMPYiu003X/yjrRiQUOhKYcYbMb6PqLOfDVgBrMVzA=="
+    },
+    {
+      "version": "1.14",
+      "notes": "v1.14：文件夹清爽了。配置、同步日志、端口号这些不再往程序文件夹里丢，统一收到系统的应用数据目录；使用说明也从 txt 搬进界面（点底部「使用说明」看）。现在文件夹里只剩 ex",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.14/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.14/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.14/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.14/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.14/NewsPPTDownloader.exe",
+        "sha256": "1894d41a0dfaead49e26dc79fe8f05b3ffc48b7533014bd9e179a605e5bd0475",
+        "size": 11515172
+      },
+      "sig": "og/icZJVVEMH+Kl4ytAR1FZF3BVDeoykZhzslOP8Ax/kX4RH6sNNHkTRvbzmOWd1Mukjrm3MIws+LmpqyxS3nsAzHCB9wwUVpM1kw2bWsWVKLSoFwJ0kPlxfKAeCdf55m+QTxxKmHvw8TnZ3sEzDVuXGu4dcDL3aC+GY2kurvAWLUMy1L8/JUi6lM5PYLW42I5bIqslkmFGHjPn4x8CpwbQFqlpw5TGGGxevraD82mCXuNYTPbnYAqa2OeU8UhPDYJoiN26oCGrGkcTED8X31ugF4dMnODtewZetLGhADJllpeWxu+IOa7OEHvQWoIOi0T3lE/LoP65c/5yPv2h3NQ=="
     }
   ]
 }
