@@ -1,0 +1,70 @@
+{
+  "generated": "2026-11-29",
+  "note": "能退回的历史版本。每个条目独立签名，改任何一项都会被客户端拒绝。",
+  "versions": [
+    {
+      "version": "1.37",
+      "notes": "老架构：PPT 由网站生成、电脑下载。网站现在还在，所以这一版能正常用",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.37/NewsPPTDownloader.exe",
+        "sha256": "a1c20683e3426c950c28041eefb3364e59ae055f7a5dbb68ad4c98cebf5e2837",
+        "size": 34638989
+      },
+      "sig": "aocdFmuwyxR+ibcCm1sZI79+KpaBfSrLhRW4/Yqh742O2tMm6A1olSn+ngvLQln5K+Lj4FX5AyiF5PodqMNnQZEfo8r0rrDy5RFmPguhTLADFwqqkRu0ORo0Ozu+39n1mfn4QGzxpYgDQ/M61I4gWLEKpYP0DOjPyhgF8w+zp42GwgUJDWotPXed5Ajo4ya2QePGlKrr2ZgwrnzDeW53gBWaOnY9Ue7LGxVaxcGoBerdNU1EFfRyl21Ijmf1uk2saEKba+3E+oE2fkOmZVZEvP0+qjeXsoMakfOlUKLlMvcOXj5Ve/Bem/cr687/SDtpDrFek38y2t0q143eHYAGZA=="
+    },
+    {
+      "version": "1.40",
+      "notes": "原生窗口第一版：不再借浏览器，双击一两秒出窗口，带托盘",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.40/NewsPPTDownloader.exe",
+        "sha256": "97de080885689043acbd1634b96a4ef1e6a34493059f4bf7ef1d51f6aae85b9c",
+        "size": 25724689
+      },
+      "sig": "PPS7OkSaCCQmvgd710tc4nCEaI/vaI20SKkaaLYz5q0A7ZEYCCRnS/eJasnktsf0DtIeLhGXIF351dif7p1SnvcY1z80uxjp1Vb+ck3EeF7rvj4rjIFzhI/cgsHyJooldimvhrEnpBZGiDB0GKDPZ5UHW/ZAH37HNY6slQsw0R8xOFQoFSYil6GUgvFgRjdT6RpFzLl1Or/+H/aL0ZFsKv1XP5CdxFWuMQ3MZdPYyIwx2/z3a2MSrH96NjGzTdF+fLtP/kqqNhnj0eQncp+cZq3cireSrDvCJxLDMF4VOGSd4HGxHI9sMyAahG6GrONVGf+nzfIOqHjmu21UjU7FYw=="
+    },
+    {
+      "version": "1.41",
+      "notes": "加了「青少年适宜与有趣」评分项（80 分），选题更适合在班里放",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.41/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.41/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.41/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.41/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.41/NewsPPTDownloader.exe",
+        "sha256": "5b6b4406a4af3c27749d91414aa4f0b7d1a8633a2f1bff4f3f65c362a8a91f1f",
+        "size": 25725185
+      },
+      "sig": "M14C8OlN6Nn3J5Hk8RriUXw3BDk4s7JNagxh/UWxtMlyeQ8NmCQ00yQpbKA9ClSmfIBcj+Z/QYzzYqpuVbk7ASpHrD7UOEVKBiR4illwZ1Oa0HEDc4lMkfsU6FNLLEWYHm+uvedtWTfBgiZI1RJ+iiU1psabNSvPIMxndSwFo67x4RqEckb/nq1rVZtTtnm+pM8mWyViZ9iVM7OA56+XE+ZkeTNrdr8tETQMngywl/JUi3KHjCBPiWiO72dyWcA9AHDuxLDI/OolfQHZdpScjUi8k4K+LZm8xM8OuN+FI2sb53jjBpugOFpjldVQJbmvCcrA4mJ134ivBSLKHnKm4A=="
+    },
+    {
+      "version": "1.42",
+      "notes": "当前版本：窗口底部两个大按钮，能彻底退出；修了确认框不弹的问题",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
+        "sha256": "e8805d50c7ebf4dccb26821283451f6c735d5294ecc2327c4a6f8212273c2145",
+        "size": 25727722
+      },
+      "sig": "yKabTQoMF1bmy53YE5SsGZnUmKAwHinZ0xHHBf8yZBY2NL8wWt6i1g76D2ss65cO6THg7N4ERhfljyP8oLVUVE1n5nqfBDDbhSLhpU+fIlWNjsZ2HkYhCDntjw5lSweGlGe+Zn5nTXhKwrqkgAMBnIC/lr0J091fTDvpxwHc2kbY/6P3JCCFBlMqWaxhdPRqZwRjARgXJvpSa2H+GjlatH0Rv8UbJVEPh6Fc3vOr0MCLLH+H1UAGiOzhNijZiTbcUbzm55XJLvZK1dmhQ1iqMu3xqeKbXOsMxqbxoIa2GEFomT3ptt8SHvXvSkEO2GXW+hOIRq6De/AADj2pw8oW0Q=="
+    }
+  ]
+}
