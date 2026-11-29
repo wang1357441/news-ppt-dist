@@ -1,21 +1,21 @@
 {
-  "version": "1.42",
-  "notes": "v1.42：把「怎么关」这件事说明白了。以前点右上角 × 只是收进右下角托盘（这是故意的，好让它在后台继续帮你出片），真要退出得右键托盘里一个小图标——可那个入口藏得太深，很多人根本找不到，只能一直看着它关不掉。现在窗口最下面有两个大按钮：「收进托盘」和红色的「彻底退出程序」，点两下就退干净。另外修了一个更坑的：以前点「退出程序」和「安装并重启」会弹确认框，而在新窗口里那个框根本不弹，点了跟没点一样——现在改成按钮自己变红、再点一次。",
-  "size": 25727722,
+  "version": "1.45",
+  "notes": "v1.45：修「旧版本没关干净，新版反倒被它接管」的毛病。有时候你装的明明是新的，双击图标却看到一个没有开场动画、图标也不对的窗口——因为后台还留着一份旧版本，它占着「只允许开一份」的位置，新版本只能把旧窗口叫出来。现在新版发现后台是更低版本，会先好好请它退出，不退就直接结束掉再自己接手；问不到版本号的那种老版本也一样处理。顺带说个更惊险的：这轮改动里查出清理代码会把程序自己的引导进程当成旧版本，等于自杀，已经修好并重测过两个场景。",
+  "size": 25744574,
   "author": "王钧泽（Wang Junze）",
   "copyright": "© 2026 王钧泽，保留所有权利 / All rights reserved",
   "notice": "https://github.com/wang1357441/news-ppt-dist/blob/main/AI_NOTICE.md",
-  "url": "https://github.com/wang1357441/news-ppt-dist/releases/tag/v1.42",
+  "url": "https://github.com/wang1357441/news-ppt-dist/releases/tag/v1.45",
   "windows": {
     "urls": [
-      "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
-      "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
-      "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe"
+      "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.45/NewsPPTDownloader.exe",
+      "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.45/NewsPPTDownloader.exe",
+      "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.45/NewsPPTDownloader.exe"
     ],
-    "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
-    "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.42/NewsPPTDownloader.exe",
-    "sha256": "e8805d50c7ebf4dccb26821283451f6c735d5294ecc2327c4a6f8212273c2145",
-    "size": 25727722
+    "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.45/NewsPPTDownloader.exe",
+    "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.45/NewsPPTDownloader.exe",
+    "sha256": "1f6343ef5a76c924ef9d2636bdd3145fcea45b79144414e14b4000756eaf7560",
+    "size": 25744574
   },
-  "sig": "yKabTQoMF1bmy53YE5SsGZnUmKAwHinZ0xHHBf8yZBY2NL8wWt6i1g76D2ss65cO6THg7N4ERhfljyP8oLVUVE1n5nqfBDDbhSLhpU+fIlWNjsZ2HkYhCDntjw5lSweGlGe+Zn5nTXhKwrqkgAMBnIC/lr0J091fTDvpxwHc2kbY/6P3JCCFBlMqWaxhdPRqZwRjARgXJvpSa2H+GjlatH0Rv8UbJVEPh6Fc3vOr0MCLLH+H1UAGiOzhNijZiTbcUbzm55XJLvZK1dmhQ1iqMu3xqeKbXOsMxqbxoIa2GEFomT3ptt8SHvXvSkEO2GXW+hOIRq6De/AADj2pw8oW0Q=="
+  "sig": "WcNXlzyWpjoFOo77zatAezgJ8a83Qww2Rl/rDSsUX3EvpwtqoO74t57S/wOhSQFWUo0mWVTruC2EbDjzIqOc4MRi18PP5H9M1IEE+0EKq0+Q5n2ly/60qszk1XvjWIxm28p8732DTnd9Jc6F0MX8Gjn87WwA16W8EddvVvhUqO0iAqPBCt2n+HBfz/reVgeKwepr6vayBTM6f55SmUqd56Wm+ViL6npRSL/bGFMilNO8xtwVib56oY5F0ncRukH+bMaSq7E5Tl4tqM96DrF4tp6hwMPwSSRSeLdrhTZgZT49R/femwlhJwjgJRV6gIIcQbkX5pnt1YmWYHiwzetRdA=="
 }
