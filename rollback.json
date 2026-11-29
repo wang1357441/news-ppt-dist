@@ -3,6 +3,22 @@
   "note": "能退回的历史版本。每个条目独立签名（版本|sha256|字节数），改任何一项都会被拒绝。清单里的每个版本都实测过：退回去之后能自己检查到新版本、下载、安装、重启，也就是退得回去、也升得回来。",
   "versions": [
     {
+      "version": "1.45",
+      "notes": "v1.45：修「旧版本没关干净，新版反倒被它接管」的毛病。有时候你装的明明是新的，双击图标却看到一个没有开场动画、图标也不对的窗口——因为后台还留着一份旧版本，它占着「只允许开一份",
+      "windows": {
+        "urls": [
+          "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.45/NewsPPTDownloader.exe",
+          "https://gh-proxy.com/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.45/NewsPPTDownloader.exe",
+          "https://ghfast.top/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.45/NewsPPTDownloader.exe"
+        ],
+        "url": "https://ghproxy.net/https://github.com/wang1357441/news-ppt-dist/releases/download/v1.45/NewsPPTDownloader.exe",
+        "fallback": "https://github.com/wang1357441/news-ppt-dist/releases/download/v1.45/NewsPPTDownloader.exe",
+        "sha256": "1f6343ef5a76c924ef9d2636bdd3145fcea45b79144414e14b4000756eaf7560",
+        "size": 25744574
+      },
+      "sig": "WcNXlzyWpjoFOo77zatAezgJ8a83Qww2Rl/rDSsUX3EvpwtqoO74t57S/wOhSQFWUo0mWVTruC2EbDjzIqOc4MRi18PP5H9M1IEE+0EKq0+Q5n2ly/60qszk1XvjWIxm28p8732DTnd9Jc6F0MX8Gjn87WwA16W8EddvVvhUqO0iAqPBCt2n+HBfz/reVgeKwepr6vayBTM6f55SmUqd56Wm+ViL6npRSL/bGFMilNO8xtwVib56oY5F0ncRukH+bMaSq7E5Tl4tqM96DrF4tp6hwMPwSSRSeLdrhTZgZT49R/femwlhJwjgJRV6gIIcQbkX5pnt1YmWYHiwzetRdA=="
+    },
+    {
       "version": "1.42",
       "notes": "v1.42：把「怎么关」这件事说明白了。以前点右上角 × 只是收进右下角托盘（这是故意的，好让它在后台继续帮你出片），真要退出得右键托盘里一个小图标——可那个入口藏得太深，很多人根",
       "windows": {
